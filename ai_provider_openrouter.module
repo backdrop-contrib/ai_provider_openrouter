@@ -256,7 +256,7 @@ function ai_provider_openrouter_models_form($form, &$form_state) {
         }
       }
 
-      $description = $model_description;
+      $description = check_plain($model_description);
       if (!empty($context_info)) {
         $description .= '<br><strong>' . implode(' | ', $context_info) . '</strong>';
       }
