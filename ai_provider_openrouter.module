@@ -304,6 +304,7 @@ function ai_provider_openrouter_models_form_submit($form, &$form_state) {
 
   $config->set('enabled_models', $enabled_models);
   $config->save();
+  ai_clear_models_cache();
 
   backdrop_set_message(t('Enabled @count models.', ['@count' => count($enabled_models)]));
 }
